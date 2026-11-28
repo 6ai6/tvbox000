@@ -1,7 +1,7 @@
 {
   "urls": [
     {
-      "name": "261110",
+      "name": "261128",
       "url": "http://www.饭太硬.cc/tv"
     },
     {
@@ -11,6 +11,30 @@
     {
       "name": "肥猫",
       "url": "http://肥猫.net"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "https://6800.kstore.vip/fish.json"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://0.wudaozhe.net/tvbox/菜妮丝.json"
+    },
+    {
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+    },
+    {
+      "name": "嗷呜",
+      "url": "https://0.wudaozhe.net/tvbox/嗷呜.json"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json"
+    },
+    {
+      "name": "夏夏影视",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json"
     },
     {
       "name": "南风",
@@ -53,10 +77,6 @@
       "url": "https://ztha.top/TVBox/thdjk.json"
     },
     {
-      "name": "小盒子4K",
-      "url": "http://xhztv.top/4k.json"
-    },
-    {
       "name": "香雅晴",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
     },
@@ -79,10 +99,6 @@
     {
       "name": "黄金",
       "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json"
-    },
-    {
-      "name": "心魔",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
     },
     {
       "name": "东篱",
@@ -109,15 +125,11 @@
       "url": "http://www.影视仓.com"
     },
     {
-      "name": "影视仓-备",
-      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json"
-    },
-    {
       "name": "电影天堂",
       "url": "http://47.96.82.41:5188/config.json"
     },
     {
-      "name": "liucn",
+      "name": "OK线路",
       "url": "https://raw.liucn.cc/box/m.json"
     },
     {
