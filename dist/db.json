@@ -9,10 +9,6 @@
       "url": "https://9280.kstore.vip/aiwex.json"
     },
     {
-      "name": "肥猫",
-      "url": "http://肥猫.net"
-    },
-    {
       "name": "摸鱼儿",
       "url": "https://6800.kstore.vip/fish.json"
     },
@@ -199,6 +195,22 @@
     {
       "name": "🐹高天流云",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "🌙月光宝盒家庭版〔多条线路〕",
+      "url": "https://jihulab.com/ygbh1/box/-/raw/main/月光宝盒"
+    },
+    {
+      "name": "⚽胖鸭〔多条线路〕",
+      "url": "https://agit.ai/cyl518/yl/raw/branch/master/ml.json"
+    },
+    {
+      "name": "🐹分享者线路",
+      "url": "https://agit.ai/66666/mao/raw/branch/master/00/000.m3u8"
+    },
+    {
+      "name": "😵巧技接口〔多条线路〕",
+      "url": "https://agit.ai/relax/adcc/raw/branch/master/tvbox.json"
     }
   ],
   "lives": [
