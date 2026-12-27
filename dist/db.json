@@ -121,12 +121,20 @@
       "url": "https://chigua.eu.org"
     },
     {
+      "name": "哈吉米",
+      "url": "https://17264.kstore.space/哈基米.png"
+    },
+    {
       "name": "分享者",
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json"
     },
     {
       "name": "时光",
       "url": "https://0.12yue.de5.net/tvbox/时光.json"
+    },
+    {
+      "name": "盒子迷",
+      "url": "https://盒子迷.top/禁止贩卖"
     },
     {
       "name": "影视仓-备",
@@ -141,26 +149,6 @@
       "url": "https://raw.liucn.cc/box/m.json"
     },
     {
-      "name": "🚀运输车",
-      "url": "https://weixine.net/ysc.json"
-    },
-    {
-      "name": "🚀动漫频道",
-      "url": "https://www.yingm.cc/dm/dm.json"
-    },
-    {
-      "name": "🚀欧歌线路",
-      "url": "http://tv.nxog.top/m/111.php?ou=%E6%AC%A7%E6%AD%8C&mz=index2&xl=&jar=index2"
-    },
-    {
-      "name": "🚀欧歌线路备用",
-      "url": "http://tv.nxog.top/m/111.php?ou=%E6%AC%A7%E6%AD%8C&xl=4"
-    },
-    {
-      "name": "🚀XH线路",
-      "url": "https://jihulab.com/clear1/yingmi/-/raw/main/xh.txt"
-    },
-    {
       "name": "🚀饭太硬线路",
       "url": "http://饭太硬.top/tv"
     },
@@ -173,12 +161,16 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"
     },
     {
+      "name": "🐹欧歌线路",
+      "url": "http://tv.nxog.top/m/111.php?ou=%E6%AC%A7%E6%AD%8C&mz=index2&xl=&jar=index2"
+    },
+    {
       "name": "🐹南风线路",
       "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json"
     },
     {
-      "name": "🐹月光宝盒",
-      "url": "https://jihulab.com/bh666/YGBH/-/raw/main/ygbox.json"
+      "name": "🐹运输车(有跑马灯)",
+      "url": "https://weixine.net/ysc.json"
     },
     {
       "name": "🐹夜猫子",
